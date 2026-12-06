@@ -44,6 +44,7 @@ ai-assisted-test-design/
 ├── standards/               Scenario and test case templates, techniques, review checklist
 ├── prompts/                 Prompts used to generate scenarios
 └── automation-exercise/
+    ├── exploration-notes.md What was seen on the real site: fields, messages, candidate bugs
     ├── user-stories.md      Simulated context: user stories with acceptance criteria
     ├── test-plan.md         Scope, risks, what is out of scope
     ├── ai-output/           Scenarios exactly as the AI generated them
