@@ -15,6 +15,15 @@ AI can write many test scenarios in seconds. Many of them are vague, repeated, o
 3. **Human review**: a checklist and a log of what the AI got wrong, missed or invented, and how it was fixed
 4. **Real application**: a test plan, reviewed scenarios, real execution with screenshots, and bug reports for Automation Exercise
 
+## Standards
+
+| Standard | What it defines |
+| --- | --- |
+| [Scenario standard](standards/scenario-template.md) | Gherkin template, 7 writing rules, tags, data-driven scenarios |
+| [Test case standard](standards/test-case-template.md) | Test case fields, priority guide, status rules |
+| [Test design techniques](standards/test-design-techniques.md) | Equivalence partitioning, boundary values, decision tables, state transitions, error guessing |
+| [AI review checklist](standards/ai-review-checklist.md) | How every AI-generated scenario is checked before use, and how changes are logged |
+
 ## Ground rules
 
 - **No invented results.** Every test case marked as executed was run on the real site, with evidence.
