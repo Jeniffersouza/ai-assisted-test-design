@@ -24,6 +24,13 @@ AI can write many test scenarios in seconds. Many of them are vague, repeated, o
 | [Test design techniques](standards/test-design-techniques.md) | Equivalence partitioning, boundary values, decision tables, state transitions, error guessing |
 | [AI review checklist](standards/ai-review-checklist.md) | How every AI-generated scenario is checked before use, and how changes are logged |
 
+## Prompts
+
+| Prompt | Use it for |
+| --- | --- |
+| [Generate scenarios from a user story](prompts/generate-scenarios.md) | The first draft: covers every acceptance criterion and lists assumptions and open questions instead of guessing |
+| [Apply one test design technique](prompts/apply-technique.md) | Going deeper on one field or rule with a named technique |
+
 ## Ground rules
 
 - **No invented results.** Every test case marked as executed was run on the real site, with evidence.
